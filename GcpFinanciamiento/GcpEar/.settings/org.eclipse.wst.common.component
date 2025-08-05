@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+        
+    <wb-module deploy-name="GcpEar-1.0.0">
+                
+        <wb-resource deploy-path="/" source-path="/target/m2e-wtp/ear-resources"/>
+                
+        <wb-resource deploy-path="/" source-path="/src/main/application" tag="defaultRootSource"/>
+        <dependent-module archiveName="com.casapellas-GcpEjb-1.0.0.jar" deploy-path="/" handle="module:/resource/GcpEjb/GcpEjb">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="com.casapellas-GcpBl-1.0.0.jar" deploy-path="/" handle="module:/resource/GcpBl/GcpBl">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="io.jsonwebtoken-jjwt-api-0.12.6.jar" deploy-path="/" handle="module:/classpath/var/M2_REPO/io/jsonwebtoken/jjwt-api/0.12.6/jjwt-api-0.12.6.jar">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="io.jsonwebtoken-jjwt-impl-0.12.6.jar" deploy-path="/" handle="module:/classpath/var/M2_REPO/io/jsonwebtoken/jjwt-impl/0.12.6/jjwt-impl-0.12.6.jar">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="io.jsonwebtoken-jjwt-jackson-0.12.6.jar" deploy-path="/" handle="module:/classpath/var/M2_REPO/io/jsonwebtoken/jjwt-jackson/0.12.6/jjwt-jackson-0.12.6.jar">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="com.fasterxml.jackson.core-jackson-databind-2.12.7.1.jar" deploy-path="/" handle="module:/classpath/var/M2_REPO/com/fasterxml/jackson/core/jackson-databind/2.12.7.1/jackson-databind-2.12.7.1.jar">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="com.fasterxml.jackson.core-jackson-annotations-2.12.7.jar" deploy-path="/" handle="module:/classpath/var/M2_REPO/com/fasterxml/jackson/core/jackson-annotations/2.12.7/jackson-annotations-2.12.7.jar">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="com.fasterxml.jackson.core-jackson-core-2.12.7.jar" deploy-path="/" handle="module:/classpath/var/M2_REPO/com/fasterxml/jackson/core/jackson-core/2.12.7/jackson-core-2.12.7.jar">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="com.casapellas-GcpRest-1.0.0.war" deploy-path="/" handle="module:/resource/GcpRest/GcpRest">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="com.casapellas-GcpJpa-1.0.0.jar" deploy-path="/" handle="module:/resource/GcpJpa/GcpJpa">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+            
+    </wb-module>
+    
+</project-modules>
